@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "fullbrightspds",
+  "version": "${version}",
+  "name": "FullBrightSPDS",
+  "description": "Automatically swaps to the spear in hotbar slot 9 while left-click is held, then restores the previous slot.",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.fullbrightspds.FullBrightSPDSClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
